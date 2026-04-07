@@ -1,0 +1,10 @@
+{
+  "name": "baby-food-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "6月龄开始的宝宝辅食月历测试版",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "check": "node --check app.js"
+  }
+}
