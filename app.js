@@ -870,11 +870,15 @@
   }
 
   function openShareDialog() {
-    buildShareImage().then(function (imageData) {
-      state.latestShare = imageData;
-      elements.sharePreview.src = imageData.dataUrl;
-      elements.shareDialog.showModal();
-    });
+    buildShareImage()
+      .then(function (imageData) {
+        state.latestShare = imageData;
+        elements.sharePreview.src = imageData.dataUrl;
+        elements.shareDialog.showModal();
+      })
+      .catch(function () {
+        alert("分享图片生成失败，请先保存当天记录后再试。");
+      });
   }
 
   function downloadShareImage() {
@@ -955,7 +959,7 @@
 
     const tipsTop = padding + headerHeight;
     drawSectionTitle(ctx, padding, tipsTop, "本月建议");
-    drawBulletText(ctx, {
+    drawBulletText({
       ctx: ctx,
       x: padding,
       y: tipsTop + 42,
@@ -1000,7 +1004,7 @@
 
     const footerTop = height - footerHeight - padding;
     drawSectionTitle(ctx, padding, footerTop, "月末分析");
-    drawBulletText(ctx, {
+    drawBulletText({
       ctx: ctx,
       x: padding,
       y: footerTop + 42,
