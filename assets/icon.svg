@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="c-bg" x1="56" y1="24" x2="464" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#251F1C"/>
+      <stop offset="55%" stop-color="#191513"/>
+      <stop offset="100%" stop-color="#120F0E"/>
+    </linearGradient>
+    <radialGradient id="c-glow-top" cx="50%" cy="28%" r="54%">
+      <stop offset="0%" stop-color="#F08256" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F08256" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="c-glow-bottom" cx="58%" cy="76%" r="50%">
+      <stop offset="0%" stop-color="#52B788" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#52B788" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="c-coral" x1="146" y1="156" x2="366" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5966B"/>
+      <stop offset="100%" stop-color="#E56E42"/>
+    </linearGradient>
+    <linearGradient id="c-green" x1="396" y1="210" x2="286" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64CC9B"/>
+      <stop offset="100%" stop-color="#3E9E72"/>
+    </linearGradient>
+    <linearGradient id="c-gold" x1="225" y1="400" x2="115" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7CD84"/>
+      <stop offset="100%" stop-color="#E6A54A"/>
+    </linearGradient>
+    <linearGradient id="c-spoon" x1="256" y1="170" x2="256" y2="342" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EFE2D6"/>
+    </linearGradient>
+    <filter id="c-ring-glow" x="68" y="68" width="376" height="376" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Warm Charcoal Base -->
+  <rect width="512" height="512" rx="112" fill="url(#c-bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#c-glow-top)"/>
+  <rect width="512" height="512" rx="112" fill="url(#c-glow-bottom)"/>
+  <rect x="2" y="2" width="508" height="508" rx="110" stroke="#FFF8F2" stroke-opacity="0.17" stroke-width="4"/>
+
+  <!-- Subtle Dial Track -->
+  <circle cx="256" cy="256" r="148" stroke="#FFF8F2" stroke-opacity="0.06" stroke-width="32"/>
+
+  <!-- Three Symmetrical Nutrition / 3-Meal Composition Arcs (96 deg each, 24 deg gaps) -->
+  <g filter="url(#c-ring-glow)" stroke-width="32" stroke-linecap="round">
+    <!-- Top Arc: Warm Coral -->
+    <path d="M 146.02 156.97 A 148 148 0 0 1 365.98 156.97" stroke="url(#c-coral)"/>
+    <!-- Bottom-Right Arc: Sprout Green -->
+    <path d="M 396.76 210.27 A 148 148 0 0 1 286.77 400.77" stroke="url(#c-green)"/>
+    <!-- Bottom-Left Arc: Peach Gold -->
+    <path d="M 225.23 400.77 A 148 148 0 0 1 115.24 210.27" stroke="url(#c-gold)"/>
+  </g>
+
+  <!-- Central Sculpted Minimalist Scandinavian Baby Spoon (Single Continuous Silhouette) -->
+  <g>
+    <path d="M 256 172
+             C 278 172 292 192 292 216
+             C 292 238 279 253 266 260
+             C 264 263 264 270 265 282
+             L 269 327
+             C 270 335 264 341 256 341
+             C 248 341 242 335 243 327
+             L 247 282
+             C 248 270 248 263 246 260
+             C 233 253 220 238 220 216
+             C 220 192 234 172 256 172 Z"
+          fill="url(#c-spoon)"/>
+    <!-- Crisp Concave Bowl Relief Arc -->
+    <path d="M 244 198 C 238 210 238 225 245 236" stroke="#191513" stroke-opacity="0.28" stroke-width="7.5" stroke-linecap="round"/>
+  </g>
+</svg>

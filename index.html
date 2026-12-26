@@ -1,9 +1,28 @@
 <!doctype html>
 <html lang="zh-CN">
   <head>
+    <!--
+      [INPUT]: 依赖 assets 品牌资源、styles.css 和 app.js。
+      [OUTPUT]: 提供辅食月历页面、站点图标和社交分享元数据。
+      [POS]: 静态站点入口；页面结构连接样式与应用脚本。
+      [PROTOCOL]: Update this header on change, then check AGENTS.md
+    -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>辅食月历</title>
+    <title>宝宝辅食月历 · Baby Food Tracker</title>
+    <meta name="description" content="从 6 月龄开始的零后端家庭辅食月历，支持三时段打卡、食材构成分析、分享长图与本地数据备份。" />
+    <meta name="theme-color" content="#171412" />
+    <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+    <link rel="icon" type="image/png" sizes="512x512" href="./assets/icon-512.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="宝宝辅食月历 · Baby Food Tracker" />
+    <meta property="og:description" content="从 6 月龄开始的零后端家庭辅食月历，支持三时段打卡、食材构成分析、分享长图与本地数据备份。" />
+    <meta property="og:url" content="https://mrhu1226.github.io/baby-food-tracker/" />
+    <meta property="og:image" content="https://mrhu1226.github.io/baby-food-tracker/assets/social-preview.png" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta property="og:image:alt" content="Baby Food Tracker 深墨营养三环图标与辅食月历功能介绍" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>

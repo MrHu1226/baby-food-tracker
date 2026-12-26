@@ -1,6 +1,9 @@
-# 宝宝辅食月历
-
-一个不依赖外部包的首版原型，用来记录 6 月龄开始的辅食月历。
+<div align="center">
+  <img src="./assets/icon.svg" width="88" height="88" alt="深墨营养三环图标" />
+  <h1>宝宝辅食月历 · Baby Food Tracker</h1>
+  <p>从 6 月龄开始的零后端家庭辅食月历，记录每日三餐，分析食材构成，分享成长点滴。</p>
+  <p><a href="https://mrhu1226.github.io/baby-food-tracker/">在线体验</a></p>
+</div>
 
 ## 当前功能
 
